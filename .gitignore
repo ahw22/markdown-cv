@@ -1,8 +1,35 @@
+# --- Build output & dependencies ---
 _site/
 .sass-cache/
+.jekyll-cache/
+.jekyll-metadata
 vendor/bundle/
 .bundle/
-ads/
-motivationsschreiben/
-cv.pdf
+
+# --- Private data (this repo is public!) ---
+# Phone number, birth date, nationality etc. are injected from here at build time.
 _data/personal.yml
+
+# Job ads, cover letters and application emails contain home address/phone.
+ads/
+bewerbungsschreiben/
+motivationsschreiben/
+
+# Generated CVs / letters and application documents
+*.pdf
+*.docx
+*.doc
+*.odt
+
+# Photos of me
+*.jpg
+*.jpeg
+*.png
+*.heic
+
+# --- Editor / OS clutter ---
+.DS_Store
+*.swp
+*~
+.idea/
+.vscode/
