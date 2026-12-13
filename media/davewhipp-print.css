@@ -213,4 +213,21 @@ p, li, #webaddress {
 }
 
 
+/* Bewerbungsfoto: klein, rechts oben neben dem Kopfbereich */
+#content {
+	position: relative;
+}
 
+#photo {
+	position: absolute;
+	top: 0;
+	right: 15%;
+}
+
+#photo img {
+	display: block;
+	width: 26mm;
+	height: 34.5mm;
+	object-fit: cover;
+	border-radius: 1mm;
+}

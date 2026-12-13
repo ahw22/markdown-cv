@@ -3,6 +3,8 @@ layout: cv
 title: Andreas Zincke Lebenslauf
 ---
 
+<div id="photo"><img src="media/photo.jpg" alt="Foto von Andreas Zincke" width="120" height="160"></div>
+
 # Andreas Zincke
 
 Applikationsentwickler

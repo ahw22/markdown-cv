@@ -198,3 +198,23 @@ strong {
 @media only screen and (max-width: 480px) {
 	make one column somehow...
 }*/
+
+
+/* Bewerbungsfoto: klein, rechts oben neben dem Kopfbereich */
+#content {
+	position: relative;
+}
+
+#photo {
+	position: absolute;
+	top: 0;
+	right: 5%;
+}
+
+#photo img {
+	display: block;
+	width: 120px;
+	height: 160px;
+	object-fit: cover;
+	border-radius: 3px;
+}
