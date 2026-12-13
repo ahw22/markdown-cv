@@ -3,7 +3,11 @@ layout: cv
 title: Andreas Zincke Lebenslauf
 ---
 
+{% if site.data.personal %}
 <div id="photo"><img src="media/photo.jpg" alt="Foto von Andreas Zincke" width="120" height="160"></div>
+{% else %}
+<div id="photo"><img src="media/photo-placeholder.svg" alt="Andreas Zincke" width="120" height="160"></div>
+{% endif %}
 
 # Andreas Zincke
 

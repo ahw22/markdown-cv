@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="160" viewBox="0 0 120 160" role="img" aria-labelledby="t">
+  <title id="t">Andreas Zincke</title>
+  <rect x="0.5" y="0.5" width="119" height="159" rx="3" fill="#faf6f5" stroke="#bc412b" stroke-width="1"/>
+  <rect x="6" y="6" width="108" height="148" rx="2" fill="none" stroke="#bc412b" stroke-opacity="0.25" stroke-width="1"/>
+  <text x="60" y="78" text-anchor="middle" dominant-baseline="middle"
+        font-family="Monaco, Menlo, 'DejaVu Sans Mono', monospace" font-size="44" font-weight="bold"
+        letter-spacing="2" fill="#bc412b">AZ</text>
+  <line x1="38" y1="108" x2="82" y2="108" stroke="#bc412b" stroke-opacity="0.5" stroke-width="1"/>
+  <text x="60" y="124" text-anchor="middle"
+        font-family="Monaco, Menlo, 'DejaVu Sans Mono', monospace" font-size="8" letter-spacing="1"
+        fill="#bc412b" fill-opacity="0.8">{ dev }</text>
+</svg>
