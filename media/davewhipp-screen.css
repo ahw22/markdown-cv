@@ -63,10 +63,10 @@ body {
 
 p {
 	position: relative;
-	left: 25%;
-	margin-bottom: 0.7em;
+	margin-left: 25%;
+	margin-bottom: 0.5em;
 	margin-right: 0;
-	width: 55%;
+	width: 70%;
 }
 
 code {
@@ -85,11 +85,9 @@ p code {
 
 
 ul {
-	position: relative;
-	left: 25%;
-	width: 75%;
-	margin-bottom: 1.5em;
-	margin-top: -0.5em;
+	margin-left: 25%;
+	width: 70%;
+	margin-bottom: 0.5em;
 }
 
 /*uncomment to get dashes in the list*/
@@ -136,20 +134,20 @@ h1+p {
 h2 {
 	font-size: 1.1em;
 	color: #bc412b;
-	margin-top: 3em;
-	position: relative;
-	top: 1.4em;
+	margin-top: 2em;
+	margin-bottom: 0.5em;
 	text-align: right;
 	width: 20%;
+	clear: both;
 }
 
 h3 {
 	font-size: 1em;
-	line-height: 2em;
-	position: relative;
-	top: 1.7em;
-	text-align: right;
+	float: left;
+	clear: left;
 	width: 20%;
+	text-align: right;
+	margin: 0 0 0.5em 0;
 }
 
 a {
@@ -162,9 +160,9 @@ a:hover {
 }
 
 #webaddress {
-	margin-top: 1em;
-	position: relative;
-	left: 25%;
+	margin-top: 0.3em;
+	margin-left: 25%;
+	margin-bottom: 0.5em;
 	color: #bc412b;
 	font-family: Monaco,Menlo,monospace,sans-serif;
 	font-size: 100%;
@@ -185,6 +183,13 @@ strong {
 
 #address {
 	display: none;
+}
+
+/* clearfix so the page height accounts for the floated h3 labels */
+#content::after {
+	content: "";
+	display: table;
+	clear: both;
 }
 
 
