@@ -25,7 +25,27 @@ Graz, Steiermark, am {{ site.time | date: "%d.%m.%Y" }}
 
 ## Über mich
 
-Angehender Applikationsentwickler (LAP Herbst 2026, BBRZ Kapfenberg) mit Fundament aus dem Software-Engineering-Studium an der TU Graz und Fokus auf Java/Spring Boot. Zuvor mehrere Jahre in der Gastronomie als Koch, Kellner und Barkeeper tätig — zuletzt im Linzer Musiktheater, wo ich neue Mitarbeiter:innen mit einschulte und regelmäßig eigenverantwortlich alleine Dienst hatte. Aus dieser Zeit sowie einigen Catering-Events bringe ich Teamfähigkeit unter Zeitdruck, Verlässlichkeit und Kundenorientierung mit. Fachlich vertiefe ich mich laufend durch eigene Projekte (Homelab, Spring-Boot-Webanwendungen).
+Applikationsentwickler mit Fundament aus dem Software-Engineering-Studium an der TU Graz und Fokus auf Java/Spring Boot. Zuvor mehrere Jahre in der Gastronomie als Koch, Kellner und Barkeeper tätig — zuletzt im Linzer Musiktheater, wo ich neue Mitarbeiter:innen mit einschulte und regelmäßig eigenverantwortlich alleine Dienst hatte. Aus dieser Zeit sowie einigen Catering-Events bringe ich Teamfähigkeit unter Zeitdruck, Verlässlichkeit und Kundenorientierung mit. Fachlich vertiefe ich mich laufend durch eigene Projekte (Homelab, Spring-Boot-Webanwendungen).
+
+## Persönliche Daten
+{% if site.data.personal %}
+### Geburtsdatum
+{{ site.data.personal.geburtsdatum }}
+
+### Staatsangehörigkeit
+{{ site.data.personal.staatsangehoerigkeit }}
+{% endif %}
+
+### Sprachkenntnisse
+Deutsch (Muttersprache), Englisch (C1, fließend in Wort und Schrift)
+
+### Kompetenzen
+**Arbeitsweise:** Problemlösungskompetenz, Genauigkeit
+**Soziales:** Teamfähigkeit, Hilfsbereitschaft, Diskretion
+**Mindset:** Lernfreudigkeit, Flexibilität
+
+### Interessen
+Fachliteratur & Vorträge, Tabletop RPGs, Community Management, Musik
 
 ## Spezialisiert in
 
@@ -35,9 +55,13 @@ Java, PHP, JavaScript, HTML/CSS, SQL
 
 ### Frameworks und Libraries
 
-Spring Boot, Lombok, JUnit, Mockito, MockMVC, JPA, Docker, Docker Compose
+Spring Boot, Lombok, JUnit, Mockito, MockMVC, JPA
 
-### Betriebsysteme
+### Tools
+
+Docker, Docker Compose
+
+### Betriebssysteme
 
 Windows, Linux (Mint, Arch, Ubuntu)
 
@@ -55,9 +79,12 @@ Clean Code Principles, SOLID, KISS, DRY
 
 ## Ausbildung
 
-`2024 - heute`
+`15/10/2026`
+**Lehrabschluss Applikationsentwickler**, WKO Graz
+
+`2024 - 10/2026`
 **Ausbildung zum Applikationsentwickler**, BBRZ Kapfenberg
-- Fokus: Applikationsentwicklung, Abschluss im Herbst 2026
+- Fokus: Applikationsentwicklung, abgeschlossen 10/2026
 
 `2018 - 2023`
 **Studium Software Engineering and Management**, TU Graz
@@ -68,6 +95,13 @@ Clean Code Principles, SOLID, KISS, DRY
 - Matura & Diplomierter Touristikkaufmann
 
 ## Projekte
+
+### CVPortal (LAP-Projekt)
+Webanwendung für das BBRZ, mit der Teilnehmer:innen Lebensläufe erstellen und teilen können. Trainer:innen sehen in einem Dashboard die Vollständigkeit der Lebensläufe und können Accounts deaktivieren oder zu Admins machen. Getrenntes REST-Backend mit OpenAPI-Dokumentation und Thymeleaf-Frontend, Authentifizierung per JWT und Argon2id-Passwort-Hashing.
+**Stack:** Java 21, Spring Boot, Spring Security, JPA, H2, Thymeleaf, Docker Compose
+<div id="webaddress">
+<a href="https://github.com/ahw22/CVPortal">https://github.com/ahw22/CVPortal</a>
+</div>
 
 ### Iterative Prisoners Dilemma
 
@@ -119,26 +153,6 @@ Webanwendung zur strukturierten Verwaltung von Bewerbungsprozessen.
 - Motel-One Salzburg Süd (Rezeption, Bar)
 - Restaurant das Anton, Linz (Service)
 - Hotel Restaurant Häupl & Burg Landskron (Küche)
-
-## About Me
-{% if site.data.personal %}
-### Geburtsdatum
-{{ site.data.personal.geburtsdatum }}
-
-### Staatsangehörigkeit
-{{ site.data.personal.staatsangehoerigkeit }}
-{% endif %}
-
-### Sprachkentnisse
-Deutsch (Muttersprache), Englisch (C1, fließend in Wort und Schrift)
-
-### Kompetenzen
-**Arbeitsweise:** Problemlösungskompetenz, Genauigkeit
-**Soziales:** Teamfähigkeit, Hilfsbereitschaft, Diskretion
-**Mindset:** Lernfreudigkeit, Flexibilität
-
-### Interessen
-Fachliteratur & Vorträge, Tabletop RPGs, Gaming, Strategische Spiele, Community Management, Musik
 
 
 <!-- ### Footer
